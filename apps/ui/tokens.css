@@ -1,0 +1,159 @@
+/* Tokens compiled by wc-ops-core (ADR-007) from ui/design/tokens.json; scoped to the three roots, never :root. Do not edit. */
+
+.lwbakery-app, .lwbakery-shell, .lwbakery-admin {
+  --lwbakery-surface: #faf7f2;
+  --lwbakery-surface-raised: #ffffff;
+  --lwbakery-surface-sunken: #f1ece3;
+  --lwbakery-line: #e4dccf;
+  --lwbakery-line-strong: #c9bfae;
+  --lwbakery-ink: #1e1a16;
+  --lwbakery-ink-muted: #675d54;
+  --lwbakery-ink-faint: #9a8f85;
+  --lwbakery-brand: #1e6b4f;
+  --lwbakery-brand-strong: #175640;
+  --lwbakery-brand-soft: #e2f0e8;
+  --lwbakery-on-brand: #ffffff;
+  --lwbakery-brand-text: #1e6b4f;
+  --lwbakery-success: var(--lwbakery-brand);
+  --lwbakery-success-soft: var(--lwbakery-brand-soft);
+  --lwbakery-warn: #9a5b00;
+  --lwbakery-warn-soft: #fbefd6;
+  --lwbakery-danger: #b42318;
+  --lwbakery-danger-soft: #fce8e6;
+  --lwbakery-info: #1d4ed8;
+  --lwbakery-info-soft: #e3ebfd;
+  --lwbakery-unpaid: #6d28d9;
+  --lwbakery-unpaid-soft: #ede9fe;
+  --lwbakery-veg: #1e8e3e;
+  --lwbakery-nonveg: #8b2e1e;
+  --lwbakery-focus: #1d4ed8;
+  --lwbakery-overlay: #1e1a16a6;
+  --lwbakery-shadow-sm: 0 1px 2px #1e1a1614;
+  --lwbakery-shadow-md: 0 8px 24px #1e1a1624;
+}
+
+.lwbakery-app[data-theme="dark"], .lwbakery-shell[data-theme="dark"], .lwbakery-admin[data-theme="dark"] {
+  --lwbakery-surface: #151311;
+  --lwbakery-surface-raised: #1f1b18;
+  --lwbakery-surface-sunken: #2a2521;
+  --lwbakery-line: #3a332d;
+  --lwbakery-line-strong: #55493f;
+  --lwbakery-ink: #f2ece4;
+  --lwbakery-ink-muted: #b5aa9e;
+  --lwbakery-ink-faint: #7e736a;
+  --lwbakery-brand: #4cb688;
+  --lwbakery-brand-strong: #6fcaa2;
+  --lwbakery-brand-soft: #163327;
+  --lwbakery-on-brand: #0b1f17;
+  --lwbakery-brand-text: #5fc395;
+  --lwbakery-success: var(--lwbakery-brand);
+  --lwbakery-success-soft: var(--lwbakery-brand-soft);
+  --lwbakery-warn: #f2b65b;
+  --lwbakery-warn-soft: #3a2b10;
+  --lwbakery-danger: #f28b82;
+  --lwbakery-danger-soft: #3d1a17;
+  --lwbakery-info: #8ab4f8;
+  --lwbakery-info-soft: #17244a;
+  --lwbakery-unpaid: #c4b5fd;
+  --lwbakery-unpaid-soft: #2b2250;
+  --lwbakery-veg: #3fbf65;
+  --lwbakery-nonveg: #e07a66;
+  --lwbakery-focus: #8ab4f8;
+  --lwbakery-overlay: #000000b3;
+  --lwbakery-shadow-sm: 0 1px 2px #00000066;
+  --lwbakery-shadow-md: 0 8px 24px #00000099;
+}
+
+.lwbakery-app[data-theme="admin"], .lwbakery-shell[data-theme="admin"], .lwbakery-admin[data-theme="admin"] {
+  --lwbakery-surface: #f0f0f1;
+  --lwbakery-surface-raised: #ffffff;
+  --lwbakery-surface-sunken: #f6f7f7;
+  --lwbakery-line: #c3c4c7;
+  --lwbakery-line-strong: #8c8f94;
+  --lwbakery-ink: #1d2327;
+  --lwbakery-ink-muted: #50575e;
+  --lwbakery-ink-faint: #787c82;
+  --lwbakery-brand: #1e6b4f;
+  --lwbakery-brand-strong: #175640;
+  --lwbakery-brand-soft: #e2f0e8;
+  --lwbakery-on-brand: #ffffff;
+  --lwbakery-brand-text: #1e6b4f;
+  --lwbakery-success: var(--lwbakery-brand);
+  --lwbakery-success-soft: var(--lwbakery-brand-soft);
+  --lwbakery-warn: #9a5b00;
+  --lwbakery-warn-soft: #fbefd6;
+  --lwbakery-danger: #b42318;
+  --lwbakery-danger-soft: #fce8e6;
+  --lwbakery-info: #1d4ed8;
+  --lwbakery-info-soft: #e3ebfd;
+  --lwbakery-unpaid: #6d28d9;
+  --lwbakery-unpaid-soft: #ede9fe;
+  --lwbakery-veg: #1e8e3e;
+  --lwbakery-nonveg: #8b2e1e;
+  --lwbakery-focus: #2271b1;
+  --lwbakery-overlay: #1e1a16a6;
+  --lwbakery-shadow-sm: 0 1px 1px #0000000a;
+  --lwbakery-shadow-md: 0 8px 24px #1d232724;
+}
+
+.lwbakery-app, .lwbakery-shell, .lwbakery-admin {
+  --lwbakery-space-1: 4px;
+  --lwbakery-space-2: 8px;
+  --lwbakery-space-3: 12px;
+  --lwbakery-space-4: 16px;
+  --lwbakery-space-5: 20px;
+  --lwbakery-space-6: 24px;
+  --lwbakery-space-8: 32px;
+  --lwbakery-space-10: 40px;
+  --lwbakery-space-12: 48px;
+  --lwbakery-touch: 44px;
+  --lwbakery-touch-staff: 56px;
+  --lwbakery-row-admin: 32px;
+  --lwbakery-measure: 60ch;
+  --lwbakery-radius-xs: 4px;
+  --lwbakery-radius-sm: 6px;
+  --lwbakery-radius-md: 10px;
+  --lwbakery-radius-lg: 14px;
+  --lwbakery-radius-xl: 20px;
+  --lwbakery-radius-pill: 999px;
+  --lwbakery-radius-ctl: 10px;
+  --lwbakery-z-sticky: 8000;
+  --lwbakery-z-cartbar: 9000;
+  --lwbakery-z-overlay: 9100;
+  --lwbakery-z-sheet: 9200;
+  --lwbakery-z-toast: 9300;
+  --lwbakery-font-display: "Manrope", "Inter", system-ui, sans-serif;
+  --lwbakery-font-sans: "Inter", "Noto Sans", system-ui, -apple-system, sans-serif;
+  --lwbakery-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-display: "Manrope", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.lwbakery-display-xl { font-family: var(--lwbakery-font-display); font-size: 40px; line-height: 44px; font-weight: 800; letter-spacing: -0.02em; }
+
+.lwbakery-display-l { font-family: var(--lwbakery-font-display); font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em; }
+
+.lwbakery-title { font-family: var(--lwbakery-font-display); font-size: 22px; line-height: 28px; font-weight: 700; }
+
+.lwbakery-heading { font-family: var(--lwbakery-font-display); font-size: 18px; line-height: 24px; font-weight: 600; }
+
+.lwbakery-order-number { font-family: var(--lwbakery-font-display); font-size: 28px; line-height: 32px; font-weight: 800; }
+
+.lwbakery-body { font-family: var(--lwbakery-font-sans); font-size: 15px; line-height: 22px; font-weight: 400; }
+
+.lwbakery-body-strong { font-family: var(--lwbakery-font-sans); font-size: 15px; line-height: 22px; font-weight: 600; }
+
+.lwbakery-small { font-family: var(--lwbakery-font-sans); font-size: 13px; line-height: 18px; font-weight: 400; }
+
+.lwbakery-label { font-family: var(--lwbakery-font-sans); font-size: 13px; line-height: 16px; font-weight: 600; }
+
+.lwbakery-caption { font-family: var(--lwbakery-font-sans); font-size: 12px; line-height: 16px; font-weight: 500; }
+
+.lwbakery-money { font-family: var(--lwbakery-font-sans); font-size: 16px; line-height: 20px; font-weight: 600; }
+
+.lwbakery-money-l { font-family: var(--lwbakery-font-sans); font-size: 24px; line-height: 28px; font-weight: 700; }
+
+.lwbakery-timer { font-family: var(--lwbakery-font-sans); font-size: 20px; line-height: 24px; font-weight: 700; }
+
+.lwbakery-code { font-family: var(--lwbakery-font-mono); font-size: 13px; line-height: 18px; font-weight: 500; }

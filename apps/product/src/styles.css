@@ -1,0 +1,66 @@
+/*
+ * Option fields on the product page. They sit inside the theme's add-to-cart form, so type and colours come from
+ * the theme; this only lays the fields out and keeps every control at least 44px tall. No colour values here.
+ */
+.lwbakery-options {
+  display: grid;
+  gap: 1em;
+  margin-block: 0 1em;
+}
+.lwbakery-options [hidden] {
+  display: none;
+}
+.lwbakery-options__group {
+  display: grid;
+  gap: 0.25em;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.lwbakery-options__label {
+  display: block;
+  padding: 0;
+  font-weight: 600;
+}
+.lwbakery-options__choice {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 44px;
+  cursor: pointer;
+}
+.lwbakery-options__choice input {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  margin: 0;
+}
+.lwbakery-options__choice input:disabled + .lwbakery-options__name {
+  opacity: 0.6;
+}
+.lwbakery-options__price {
+  font-weight: 400;
+  opacity: 0.85;
+}
+.lwbakery-options__select,
+.lwbakery-options__text {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 28em;
+  min-height: 44px;
+}
+.lwbakery-options__hint,
+.lwbakery-options__error,
+.lwbakery-options__total {
+  margin: 0;
+}
+.lwbakery-options__hint {
+  font-size: 0.875em;
+  opacity: 0.85;
+}
+.lwbakery-options__error {
+  font-size: 0.875em;
+  font-weight: 600;
+  color: var(--wc-red, firebrick);
+}

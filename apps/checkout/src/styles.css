@@ -1,0 +1,157 @@
+/* Date picker layout; colours and type come from the generated tokens (apps/ui). */
+.lwbakery-picker {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+  margin: 16px 0;
+  background: transparent;
+}
+.lwbakery-picker__notice,
+.lwbakery-picker__chosen,
+.lwbakery-picker__hold,
+.lwbakery-picker__month {
+  margin: 0;
+}
+.lwbakery-picker__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.lwbakery-picker__month {
+  flex: 1;
+  text-align: center;
+}
+.lwbakery-picker__step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--lwbakery-line-strong);
+  border-radius: var(--lwbakery-radius-md, 8px);
+  background: var(--lwbakery-surface-raised);
+  color: var(--lwbakery-ink);
+  font: inherit;
+  font-size: 1.25em;
+  line-height: 1;
+  cursor: pointer;
+}
+.lwbakery-picker__step:disabled {
+  color: var(--lwbakery-ink-faint);
+  cursor: not-allowed;
+}
+.lwbakery-picker__grid {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 1px; /* Seven 44px days fit a 375px phone. */
+  table-layout: fixed;
+}
+.lwbakery-picker__grid th {
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: var(--lwbakery-ink-muted);
+  font-size: 0.8125em;
+  font-weight: 600;
+  text-align: center;
+}
+.lwbakery-picker__cell {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: center;
+  vertical-align: top;
+}
+.lwbakery-picker__cell.is-outside {
+  height: 52px;
+  color: var(--lwbakery-ink-faint);
+  vertical-align: middle;
+}
+.lwbakery-picker__day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 100%;
+  min-width: 0;
+  min-height: 52px;
+  padding: 4px 1px;
+  border: 1px solid var(--lwbakery-line-strong);
+  border-radius: var(--lwbakery-radius-md, 8px);
+  background: var(--lwbakery-surface-raised);
+  color: var(--lwbakery-ink);
+  font: inherit;
+  line-height: 1.15;
+  cursor: pointer;
+}
+.lwbakery-picker__day:focus-visible,
+.lwbakery-picker__step:focus-visible {
+  outline: 2px solid var(--lwbakery-focus);
+  outline-offset: 2px;
+}
+.lwbakery-picker__num {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+/* The reason sits on the lower half of its day; the day's button is the whole cell underneath it. */
+.lwbakery-picker__why {
+  position: absolute;
+  right: 1px;
+  bottom: 4px;
+  left: 1px;
+  color: var(--lwbakery-ink-muted);
+  font-size: 0.6875em;
+  font-weight: 500;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+.lwbakery-picker__cell.has-why .lwbakery-picker__day {
+  justify-content: flex-start;
+  padding-top: 5px;
+}
+.lwbakery-picker__day.is-too_soon,
+.lwbakery-picker__day.is-closed,
+.lwbakery-picker__day.is-full {
+  border-style: dashed;
+  border-color: var(--lwbakery-line);
+  background: var(--lwbakery-surface-sunken);
+  color: var(--lwbakery-ink-muted);
+  cursor: not-allowed;
+}
+.lwbakery-picker__day.is-too_soon .lwbakery-picker__num,
+.lwbakery-picker__day.is-closed .lwbakery-picker__num,
+.lwbakery-picker__day.is-full .lwbakery-picker__num {
+  font-weight: 400;
+  text-decoration: line-through;
+}
+.lwbakery-picker__day.is-selected {
+  border-color: var(--lwbakery-brand);
+  background: var(--lwbakery-brand-soft);
+  box-shadow: inset 0 0 0 1px var(--lwbakery-brand);
+}
+.lwbakery-picker__day[aria-disabled='true'].is-open {
+  cursor: progress;
+}
+.lwbakery-picker__windows {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.lwbakery-picker__windows legend {
+  padding: 0;
+  margin-bottom: 6px;
+}
+.lwbakery-picker__windows .lwbakery-chip {
+  min-height: 44px;
+}
+.lwbakery-block-placeholder {
+  padding: 16px;
+  border: 1px dashed currentColor;
+}

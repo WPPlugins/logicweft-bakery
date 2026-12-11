@@ -1,0 +1,118 @@
+/* Operator App layout: works from a 375px phone in portrait to a 768px tablet in landscape and wider. */
+body.lwbakery-operator-page,
+.lwbakery-shell { background: var(--lwbakery-surface); color: var(--lwbakery-ink); font-family: var(--lwbakery-font-sans); }
+body.lwbakery-operator-page { margin: 0; }
+.lwbakery-op { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+.lwbakery-op-main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: var(--lwbakery-space-4); box-sizing: border-box; }
+.lwbakery-op-screen { display: flex; flex-direction: column; gap: var(--lwbakery-space-4); min-width: 0; }
+.lwbakery-op-screen p, .lwbakery-op-screen h1, .lwbakery-op-screen h2, .lwbakery-op-screen h3 { margin: 0; }
+.lwbakery-op-head { display: flex; flex-direction: column; gap: var(--lwbakery-space-1); }
+.lwbakery-op-head--row { flex-direction: row; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--lwbakery-space-3); }
+.lwbakery-op-head--row > div { min-width: 0; }
+.lwbakery-op-toolbar { display: flex; flex-wrap: wrap; gap: var(--lwbakery-space-2); align-items: flex-end; }
+.lwbakery-op-loading { padding: var(--lwbakery-space-6) 0; }
+.lwbakery-op-stack { display: flex; flex-direction: column; gap: var(--lwbakery-space-3); }
+.lwbakery-op-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lwbakery-space-2); }
+.lwbakery-op-columns { display: grid; gap: var(--lwbakery-space-4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .lwbakery-op-columns { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; } }
+.lwbakery-op-group { display: flex; flex-direction: column; gap: var(--lwbakery-space-3); padding: var(--lwbakery-space-4); min-width: 0; }
+.lwbakery-op-summary { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lwbakery-space-2) var(--lwbakery-space-4); }
+
+/* Status strip: offline and pending sync. Colour always comes with a word. */
+.lwbakery-op-status { position: sticky; top: 0; z-index: var(--lwbakery-z-sticky); display: flex; flex-wrap: wrap; align-items: center; gap: var(--lwbakery-space-2); padding: var(--lwbakery-space-2) var(--lwbakery-space-4); background: var(--lwbakery-warn-soft); border-bottom: 1px solid var(--lwbakery-line); }
+
+/* Bottom tabs. */
+.lwbakery-op-tabs { position: sticky; bottom: 0; z-index: var(--lwbakery-z-sticky); display: flex; background: var(--lwbakery-surface-raised); border-top: 1px solid var(--lwbakery-line); padding-bottom: env(safe-area-inset-bottom); }
+.lwbakery-op-tab { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; min-height: var(--lwbakery-touch-staff); padding: 0 var(--lwbakery-space-1); font-weight: 600; font-size: 14px; text-align: center; color: var(--lwbakery-ink-muted); text-decoration: none; }
+.lwbakery-op-tab[aria-current='page'] { color: var(--lwbakery-brand-text); box-shadow: inset 0 3px 0 var(--lwbakery-brand); }
+.lwbakery-op-tab:focus-visible { outline: 3px solid var(--lwbakery-focus); outline-offset: -3px; }
+
+/* Alerts on the bake list. */
+.lwbakery-op-alertrow { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--lwbakery-space-1) var(--lwbakery-space-3); min-height: var(--lwbakery-touch-staff); padding: var(--lwbakery-space-2) var(--lwbakery-space-3); border: 1px solid var(--lwbakery-warn); border-inline-start-width: 6px; border-radius: var(--lwbakery-radius-md); background: var(--lwbakery-warn-soft); color: var(--lwbakery-ink); font: inherit; text-align: start; cursor: pointer; }
+.lwbakery-op-alertrow[data-tone='danger'] { border-color: var(--lwbakery-danger); background: var(--lwbakery-danger-soft); }
+.lwbakery-op-alertrow[data-tone='info'] { border-color: var(--lwbakery-info); background: var(--lwbakery-info-soft); }
+.lwbakery-op-alertrow:focus-visible { outline: 3px solid var(--lwbakery-focus); outline-offset: 2px; }
+
+/* Lists and rows (56px targets). */
+.lwbakery-op-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--lwbakery-space-2); }
+.lwbakery-op-row__main { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.lwbakery-op-row__main > span { overflow-wrap: anywhere; }
+.lwbakery-op-row__badges { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lwbakery-space-1); margin-top: var(--lwbakery-space-1); }
+/* A badge in a badge row wraps its own text (a long reason or date) instead of widening the screen. */
+body .lwbakery-shell .lwbakery-op-row__badges .lwbakery-badge { height: auto; min-height: 22px; max-width: 100%; padding-block: 2px; line-height: 18px; white-space: normal; overflow-wrap: anywhere; }
+.lwbakery-op-member { display: flex; align-items: center; gap: var(--lwbakery-space-2); min-height: var(--lwbakery-touch-staff); padding: var(--lwbakery-space-2) var(--lwbakery-space-3); border: 1px solid var(--lwbakery-line); border-radius: var(--lwbakery-radius-md); background: var(--lwbakery-surface-raised); }
+@media (max-width: 480px) { .lwbakery-op-member { flex-wrap: wrap; } .lwbakery-op-member .lwbakery-op-row__main { flex-basis: 100%; } }
+
+/* Bake list: totals by product, then order rows with a one-tap next status. */
+.lwbakery-op-total { display: flex; gap: var(--lwbakery-space-3); align-items: flex-start; padding: var(--lwbakery-space-2) 0; border-bottom: 1px solid var(--lwbakery-line); }
+.lwbakery-op-total:last-child { border-bottom: 0; }
+.lwbakery-op-total__units { flex: 0 0 auto; min-width: 2.2em; font-size: 28px; line-height: 1.1; font-weight: 700; text-align: end; }
+.lwbakery-op-total__body { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.lwbakery-op-order { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lwbakery-space-2); padding: var(--lwbakery-space-2); border: 1px solid var(--lwbakery-line); border-radius: var(--lwbakery-radius-md); background: var(--lwbakery-surface-raised); }
+.lwbakery-op-order__main { flex: 1 1 16em; min-width: 0; min-height: var(--lwbakery-touch-staff); display: flex; flex-direction: column; gap: 2px; padding: var(--lwbakery-space-1); border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.lwbakery-op-order__main > span { overflow-wrap: anywhere; }
+.lwbakery-op-order__main:focus-visible { outline: 3px solid var(--lwbakery-focus); outline-offset: 2px; }
+.lwbakery-op-order__next { flex: 0 0 auto; }
+@media (max-width: 480px) { .lwbakery-op-order__next { flex: 1 1 100%; } }
+.lwbakery-op-printbar { padding: var(--lwbakery-space-3); border: 1px dashed var(--lwbakery-line-strong); border-radius: var(--lwbakery-radius-md); }
+.lwbakery-op-empty { padding: var(--lwbakery-space-6) var(--lwbakery-space-4); text-align: center; }
+.lwbakery-op-date { display: flex; flex-direction: column; gap: var(--lwbakery-space-1); }
+/* Staff targets are 56px: the shared input is sized for customers. */
+body .lwbakery-shell .lwbakery-op-screen .lwbakery-input { min-height: var(--lwbakery-touch-staff); }
+
+/* Order: lines with their options, and the message on the cake set apart and large. */
+.lwbakery-op-line { display: block; }
+.lwbakery-op-line-item { display: flex; flex-direction: column; gap: var(--lwbakery-space-2); padding: var(--lwbakery-space-2) 0; border-bottom: 1px solid var(--lwbakery-line); }
+.lwbakery-op-line-item:last-child { border-bottom: 0; }
+.lwbakery-op-line-item__name { overflow-wrap: anywhere; }
+.lwbakery-op-facts { display: flex; flex-direction: column; gap: 2px; margin: 0; }
+.lwbakery-op-fact { display: flex; flex-wrap: wrap; gap: 0 var(--lwbakery-space-2); }
+.lwbakery-op-fact dt::after { content: ':'; }
+.lwbakery-op-fact dd { margin: 0; overflow-wrap: anywhere; }
+.lwbakery-op-message { margin: 0; display: flex; flex-direction: column; gap: var(--lwbakery-space-1); }
+.lwbakery-op-message__text { margin: 0; padding: var(--lwbakery-space-3) var(--lwbakery-space-4); border: 2px solid var(--lwbakery-ink); border-radius: var(--lwbakery-radius-md); background: var(--lwbakery-surface-raised); font-size: 24px; line-height: 1.3; font-weight: 700; white-space: pre-wrap; overflow-wrap: anywhere; unicode-bidi: plaintext; }
+.lwbakery-op-typed { white-space: pre-wrap; overflow-wrap: anywhere; unicode-bidi: plaintext; }
+a.lwbakery-btn { text-decoration: none; }
+
+/* Calendar: a list of days on a phone, one line per day on a tablet, weeks side by side from 1024px. */
+.lwbakery-op-days { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--lwbakery-space-2); grid-template-columns: minmax(0, 1fr); }
+.lwbakery-op-days > li { display: flex; min-width: 0; }
+.lwbakery-op-day { flex: 1; min-width: 0; min-height: var(--lwbakery-touch-staff); display: flex; flex-direction: column; gap: 2px; padding: var(--lwbakery-space-2) var(--lwbakery-space-3); border: 1px solid var(--lwbakery-line); border-inline-start: 6px solid var(--lwbakery-line-strong); border-radius: var(--lwbakery-radius-md); background: var(--lwbakery-surface-raised); color: inherit; font: inherit; text-align: start; cursor: pointer; overflow-wrap: break-word; }
+.lwbakery-op-day[data-today='true'] { border-inline-start-color: var(--lwbakery-brand); }
+.lwbakery-op-day[data-closed='true'] { background: var(--lwbakery-surface-sunken); }
+.lwbakery-op-day[data-past='true'] { color: var(--lwbakery-ink-muted); }
+.lwbakery-op-day:focus-visible { outline: 3px solid var(--lwbakery-focus); outline-offset: 2px; }
+/* A badge that wraps (a long reason) stays a label, not an oval. */
+body .lwbakery-shell .lwbakery-op-days .lwbakery-badge { border-radius: var(--lwbakery-radius-sm); overflow-wrap: break-word; }
+@media (min-width: 600px) and (max-width: 1023px) {
+  .lwbakery-op-day { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 2px var(--lwbakery-space-4); }
+  .lwbakery-op-day > :first-child { min-width: 7em; }
+  .lwbakery-op-day .lwbakery-op-row__badges { margin-top: 0; margin-inline-start: auto; }
+}
+@media (min-width: 1024px) { .lwbakery-op-days { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+
+/* Notices. */
+.lwbakery-op-notices { position: fixed; inset-inline: var(--lwbakery-space-4); bottom: calc(var(--lwbakery-touch-staff) + var(--lwbakery-space-4) + env(safe-area-inset-bottom)); z-index: var(--lwbakery-z-toast); display: flex; flex-direction: column; align-items: center; gap: var(--lwbakery-space-2); pointer-events: none; }
+.lwbakery-op-notice { pointer-events: auto; max-width: 560px; padding: var(--lwbakery-space-3) var(--lwbakery-space-4); border-radius: var(--lwbakery-radius-md); box-shadow: var(--lwbakery-shadow-md); background: var(--lwbakery-ink); color: var(--lwbakery-surface-raised); font-weight: 600; }
+.lwbakery-op-notice[data-tone='success'] { background: var(--lwbakery-brand); color: var(--lwbakery-on-brand); }
+.lwbakery-op-notice[data-tone='danger'] { background: var(--lwbakery-danger); color: var(--lwbakery-on-brand); }
+.lwbakery-op-notice[data-tone='warn'] { background: var(--lwbakery-warn-soft); color: var(--lwbakery-ink); border: 1px solid var(--lwbakery-warn); }
+
+@media print {
+  .lwbakery-op-tabs, .lwbakery-op-status, .lwbakery-op-notices { display: none !important; }
+  .lwbakery-op-main { max-width: none; padding: 0; }
+}
+
+/* Text arrows point the way the page reads: mirrored right to left. */
+.lwbakery-op-arrow { display: inline-block; }
+[dir='rtl'] .lwbakery-op-arrow { transform: scaleX(-1); }
+
+/* Names, addresses and what a customer typed keep their own reading direction on a right-to-left page: a
+   Latin-script address in an Arabic or Hebrew bakery reads "66 Station Road", not "Station Road 66", and translated
+   text stays right-to-left. The lines still align with the page. */
+.lwbakery-op-screen :is(.lwbakery-body-strong, .lwbakery-heading, .lwbakery-op-line, .lwbakery-op-row__main > span, .lwbakery-op-order__main > span, .lwbakery-op-fact dd) {
+  unicode-bidi: plaintext;
+}
+[dir='rtl'] .lwbakery-op-screen :is(.lwbakery-body-strong, .lwbakery-heading, .lwbakery-op-line, .lwbakery-op-row__main > span, .lwbakery-op-order__main > span, .lwbakery-op-fact dd) {
+  text-align: right;
+}

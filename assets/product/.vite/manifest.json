@@ -1,0 +1,11 @@
+{
+  "src/main.ts": {
+    "file": "assets/main-Bpboj5G7.js",
+    "name": "main",
+    "src": "src/main.ts",
+    "isEntry": true,
+    "css": [
+      "assets/main-FhemzURB.css"
+    ]
+  }
+}

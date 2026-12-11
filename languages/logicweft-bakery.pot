@@ -1,0 +1,2817 @@
+# Copyright (C) 2026 LogicWeft
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LogicWeft Bakery – Custom Cake Orders, Lead Times and Pre-Orders for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/logicweft-bakery\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-06T10:52:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: logicweft-bakery\n"
+
+#. Plugin Name of the plugin
+#: logicweft-bakery.php
+msgid "LogicWeft Bakery – Custom Cake Orders, Lead Times and Pre-Orders for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: logicweft-bakery.php
+msgid "https://logicweft.com/plugins"
+msgstr ""
+
+#. Description of the plugin
+#: logicweft-bakery.php
+msgid "Custom cake orders and bakery pre-orders on WooCommerce: a notice period and a daily limit per product, cake options and a message on the cake, a pickup or delivery date at checkout, and a bake list for each day."
+msgstr ""
+
+#. Author of the plugin
+#: logicweft-bakery.php
+msgid "LogicWeft"
+msgstr ""
+
+#. Author URI of the plugin
+#: logicweft-bakery.php
+msgid "https://logicweft.com"
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:48
+#: src/Options/Admin/Screens.php:45
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:49
+#: src/Setup/SetupPage.php:51
+msgid "Set up"
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:65
+msgid "LogicWeft Bakery is active. Mark your made-to-order products and set their notice to start taking orders for a date."
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:67
+#: src/Setup/Overview.php:46
+#: src/Setup/SetupPage.php:51
+#: src/Setup/SetupPage.php:201
+msgid "Set up your bakery"
+msgstr ""
+
+#: src/Admin/ActivationNotice.php:69
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/InstallNotice.php:38
+msgid "LogicWeft Bakery could not create its database tables."
+msgstr ""
+
+#. translators: %s: comma-separated database table names.
+#: src/Admin/InstallNotice.php:42
+#, php-format
+msgid "Missing: %s."
+msgstr ""
+
+#: src/Admin/InstallNotice.php:46
+msgid "Dates at checkout, cake options and the bake list stay off until they exist. It tries again each time you open the dashboard; if this notice stays, ask your host to check that the database user can create tables."
+msgstr ""
+
+#: src/Admin/Menu.php:34
+#: src/Admin/Menu.php:52
+#: src/Privacy/PolicyText.php:23
+msgid "LogicWeft Bakery"
+msgstr ""
+
+#: src/Admin/Menu.php:35
+#: src/Catalog/ProductTab.php:88
+#: src/Operator/App.php:228
+#: src/Operator/App.php:229
+#: src/Operator/App.php:253
+#: src/Woo/AdminOrderPanel.php:60
+msgid "Bakery"
+msgstr ""
+
+#: src/Admin/Menu.php:42
+msgid "Overview"
+msgstr ""
+
+#: src/Admin/Menu.php:53
+msgid "Made-to-order products with a notice period and a daily limit, cake options, a pickup or delivery date at checkout and a bake list for each day, on WooCommerce."
+msgstr ""
+
+#: src/Bakelist/Labels.php:27
+#: src/Operator/Words.php:101
+#: src/Woo/Labels.php:82
+msgid "New"
+msgstr ""
+
+#: src/Bakelist/Labels.php:28
+#: src/Operator/Words.php:102
+#: src/Woo/Labels.php:84
+msgid "In progress"
+msgstr ""
+
+#: src/Bakelist/Labels.php:29
+#: src/Operator/Words.php:103
+#: src/Setup/SetupPage.php:316
+#: src/Woo/Labels.php:86
+msgid "Ready"
+msgstr ""
+
+#: src/Bakelist/Labels.php:30
+#: src/Operator/Words.php:104
+#: src/Woo/Labels.php:88
+msgid "Collected"
+msgstr ""
+
+#: src/Bakelist/Labels.php:31
+#: src/Operator/Words.php:105
+#: src/Woo/Labels.php:90
+msgid "Delivered"
+msgstr ""
+
+#: src/Bakelist/Labels.php:32
+#: src/Operator/Words.php:106
+#: src/Woo/Labels.php:92
+msgid "Cancelled"
+msgstr ""
+
+#: src/Bakelist/Labels.php:51
+#: src/Demo/OrdersPart.php:211
+#: src/Operator/Words.php:99
+#: src/Woo/Labels.php:71
+msgid "Delivery"
+msgstr ""
+
+#: src/Bakelist/Labels.php:51
+#: src/Operator/Words.php:100
+#: src/Woo/Labels.php:71
+msgid "Pickup"
+msgstr ""
+
+#. translators: 1: previous bake status, 2: new bake status.
+#: src/Bakelist/StatusChange.php:133
+#, php-format
+msgid "Bake status: %1$s → %2$s."
+msgstr ""
+
+#: src/Bakelist/StatusChange.php:184
+msgid "Completed on handover by LogicWeft Bakery."
+msgstr ""
+
+#: src/Catalog/ProductTab.php:118
+msgid "Made to order"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:119
+msgid "Customers choose a pickup or delivery date for this product at checkout."
+msgstr ""
+
+#: src/Catalog/ProductTab.php:124
+msgid "Notice needed"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:126
+#: src/Setup/SetupPage.php:589
+msgid "Unit of the notice"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:128
+#: src/Options/Admin/AdminStrings.php:143
+#: src/Setup/SetupPage.php:591
+msgid "hours"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:129
+#: src/Options/Admin/AdminStrings.php:140
+#: src/Setup/SetupPage.php:592
+msgid "days"
+msgstr ""
+
+#. translators: %s: the store's usual notice, e.g. "48 hours" or "2 days".
+#: src/Catalog/ProductTab.php:134
+#, php-format
+msgid "Up to 60 days. 0 uses the bakery’s usual notice (%s)."
+msgstr ""
+
+#: src/Catalog/ProductTab.php:142
+msgid "Daily limit"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:151
+msgid "The most units of this product the bakery makes for one day. 0 means no limit of its own. Variations count together."
+msgstr ""
+
+#: src/Catalog/ProductTab.php:157
+#: src/Options/Admin/Screens.php:43
+msgid "Option groups"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:158
+msgid "Choose option groups"
+msgstr ""
+
+#: src/Catalog/ProductTab.php:163
+msgid "The product page asks for these, in this order. Drag to change the order."
+msgstr ""
+
+#: src/Catalog/ProductTab.php:165
+msgid "Manage option groups"
+msgstr ""
+
+#. translators: %s: option group name.
+#: src/Catalog/ProductTab.php:235
+#, php-format
+msgid "%s (inactive)"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Catalog/ProductTab.php:247
+#: assets/checkout/checkout-ERCPapx1.js:1
+#, php-format,js-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours.
+#: src/Catalog/ProductTab.php:250
+#: assets/checkout/checkout-ERCPapx1.js:1
+#, php-format,js-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Checkout/Selection.php:91
+#: src/Checkout/Selection.php:218
+msgid "That date is not valid. Choose a date from the calendar."
+msgstr ""
+
+#: src/Checkout/Selection.php:95
+msgid "Nothing in your cart needs a date."
+msgstr ""
+
+#: src/Checkout/Selection.php:103
+#: src/Rest/Permissions.php:70
+msgid "Your session expired. Reload the page and try again."
+msgstr ""
+
+#: src/Checkout/Selection.php:213
+msgid "Choose a delivery date."
+msgstr ""
+
+#: src/Checkout/Selection.php:213
+msgid "Choose a pickup date."
+msgstr ""
+
+#: src/Checkout/Selection.php:227
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Choose a time."
+msgstr ""
+
+#: src/Checkout/Selection.php:322
+msgid "That date is too soon for this order. Please choose a later date."
+msgstr ""
+
+#: src/Checkout/Selection.php:322
+msgid "We are closed on that date. Please choose another date."
+msgstr ""
+
+#: src/Checkout/Selection.php:334
+#: src/Woo/OrderDates.php:616
+msgid "That time is not offered. Choose another time."
+msgstr ""
+
+#: src/Checkout/StoreApi.php:139
+msgid "Chosen due date in the store's time zone, e.g. 2026-12-18."
+msgstr ""
+
+#: src/Checkout/StoreApi.php:145
+msgid "Chosen time window, e.g. 10:00-12:00, or empty for none."
+msgstr ""
+
+#: src/Checkout/StoreApi.php:167
+msgid "Unknown action."
+msgstr ""
+
+#: src/Demo/CatalogPart.php:88
+#: src/Demo/CatalogPart.php:105
+msgid "Size"
+msgstr ""
+
+#: src/Demo/CatalogPart.php:119
+msgid "Staff day out (demo)"
+msgstr ""
+
+#: src/Demo/DemoData.php:46
+#: src/Setup/StarterGroups.php:36
+msgid "Flavours"
+msgstr ""
+
+#: src/Demo/DemoData.php:47
+#: src/Setup/StarterGroups.php:37
+msgid "Flavour"
+msgstr ""
+
+#: src/Demo/DemoData.php:52
+#: src/Setup/StarterGroups.php:42
+msgid "Vanilla"
+msgstr ""
+
+#: src/Demo/DemoData.php:56
+#: src/Setup/StarterGroups.php:45
+msgid "Chocolate"
+msgstr ""
+
+#: src/Demo/DemoData.php:59
+#: src/Setup/StarterGroups.php:46
+msgid "Lemon"
+msgstr ""
+
+#: src/Demo/DemoData.php:61
+#: src/Setup/StarterGroups.php:47
+msgid "Red velvet"
+msgstr ""
+
+#: src/Demo/DemoData.php:67
+#: src/Demo/DemoData.php:68
+#: src/Operator/Words.php:183
+msgid "Extras"
+msgstr ""
+
+#: src/Demo/DemoData.php:73
+msgid "Candles"
+msgstr ""
+
+#: src/Demo/DemoData.php:77
+msgid "Cake topper"
+msgstr ""
+
+#: src/Demo/DemoData.php:81
+msgid "Gift box"
+msgstr ""
+
+#: src/Demo/DemoData.php:87
+#: src/Setup/StarterGroups.php:65
+msgid "Cake message"
+msgstr ""
+
+#: src/Demo/DemoData.php:88
+#: src/Setup/StarterGroups.php:66
+msgid "Message on the cake"
+msgstr ""
+
+#: src/Demo/DemoData.php:105
+msgid "Celebration cake"
+msgstr ""
+
+#: src/Demo/DemoData.php:106
+msgid "Three layers, made for your day. Choose the size, the flavour and a message."
+msgstr ""
+
+#: src/Demo/DemoData.php:109
+msgid "6 inch"
+msgstr ""
+
+#: src/Demo/DemoData.php:110
+msgid "8 inch"
+msgstr ""
+
+#: src/Demo/DemoData.php:111
+msgid "10 inch"
+msgstr ""
+
+#: src/Demo/DemoData.php:119
+msgid "Cupcake box (6)"
+msgstr ""
+
+#: src/Demo/DemoData.php:120
+msgid "Six cupcakes in one flavour, baked the morning you collect them."
+msgstr ""
+
+#: src/Demo/DemoData.php:129
+msgid "Lemon drizzle loaf"
+msgstr ""
+
+#: src/Demo/DemoData.php:130
+msgid "A whole loaf cake, baked to order."
+msgstr ""
+
+#: src/Demo/DemoData.php:139
+msgid "Sourdough loaf"
+msgstr ""
+
+#: src/Demo/DemoData.php:140
+msgid "Baked every morning. No need to order ahead."
+msgstr ""
+
+#: src/Demo/DemoData.php:163
+msgid "Happy 30th Maya"
+msgstr ""
+
+#: src/Demo/DemoData.php:165
+msgid "Congratulations Sam & Jo"
+msgstr ""
+
+#: src/Demo/DemoData.php:167
+msgid "Happy Birthday Grandma"
+msgstr ""
+
+#: src/Demo/DemoData.php:173
+msgid "Good luck Priya!"
+msgstr ""
+
+#: src/Demo/DemoData.php:177
+msgid "Just married"
+msgstr ""
+
+#: src/Demo/OrdersPart.php:211
+msgid "Collect at the bakery"
+msgstr ""
+
+#: src/Demo/OrdersPart.php:216
+msgid "Cash on delivery"
+msgstr ""
+
+#: src/Demo/OrdersPart.php:216
+msgid "Paid online (demo)"
+msgstr ""
+
+#: src/Install/Roles.php:132
+msgid "Bakery owner"
+msgstr ""
+
+#: src/Install/Roles.php:133
+msgid "Bakery manager"
+msgstr ""
+
+#: src/Install/Roles.php:134
+msgid "Baker"
+msgstr ""
+
+#: src/Operator/App.php:254
+msgid "Turn on JavaScript to use the Bakery app."
+msgstr ""
+
+#: src/Operator/App.php:255
+msgid "The Bakery app is not built. Run pnpm build."
+msgstr ""
+
+#: src/Operator/App.php:256
+msgid "No access to the Bakery app"
+msgstr ""
+
+#: src/Operator/App.php:257
+msgid "Your account is not a bakery staff account. Ask the bakery owner to give you a staff role."
+msgstr ""
+
+#: src/Operator/App.php:258
+msgid "Log in as someone else"
+msgstr ""
+
+#: src/Operator/Screens.php:44
+#: src/Operator/Words.php:61
+#: src/Printing/PrintPage.php:155
+#: src/Setup/Overview.php:78
+#: templates/print/bake-list.php:19
+msgid "Bake list"
+msgstr ""
+
+#: src/Operator/Screens.php:45
+#: src/Operator/Words.php:139
+msgid "Calendar"
+msgstr ""
+
+#: src/Operator/Screens.php:46
+#: src/Operator/Words.php:170
+msgid "More"
+msgstr ""
+
+#: src/Operator/Words.php:25
+msgid "Screens"
+msgstr ""
+
+#: src/Operator/Words.php:26
+msgid "You cannot open this screen"
+msgstr ""
+
+#: src/Operator/Words.php:27
+msgid "Your role does not include it. Pick a screen below or ask the bakery owner."
+msgstr ""
+
+#: src/Operator/Words.php:28
+#: src/Options/Admin/AdminStrings.php:42
+#: src/Options/Admin/Screens.php:97
+msgid "Loading…"
+msgstr ""
+
+#: src/Operator/Words.php:29
+msgid "This could not be loaded"
+msgstr ""
+
+#: src/Operator/Words.php:30
+#: src/Options/Admin/AdminStrings.php:44
+msgid "Try again"
+msgstr ""
+
+#: src/Operator/Words.php:31
+msgid "Offline"
+msgstr ""
+
+#: src/Operator/Words.php:32
+msgid "You are offline. Status changes are saved on this device and sent when the connection returns. Moving an order to another date and changing closed days need a connection."
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:34
+#, php-format
+msgid "Pending sync: %d"
+msgstr ""
+
+#: src/Operator/Words.php:35
+msgid "Pending sync"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:37
+#, php-format
+msgid "Changes synced: %d"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:39
+#, php-format
+msgid "Changes not synced because someone else changed the order: %d. Check the bake list."
+msgstr ""
+
+#: src/Operator/Words.php:40
+#: src/Options/Admin/AdminStrings.php:30
+msgid "Someone else changed this"
+msgstr ""
+
+#: src/Operator/Words.php:41
+msgid "The latest state is shown. Check it and try again."
+msgstr ""
+
+#: src/Operator/Words.php:42
+msgid "That change was not saved"
+msgstr ""
+
+#: src/Operator/Words.php:43
+msgid "This needs a connection. Try again when you are back online."
+msgstr ""
+
+#: src/Operator/Words.php:44
+msgid "Saved on this device. It will sync when the connection returns."
+msgstr ""
+
+#: src/Operator/Words.php:45
+#: src/Setup/SetupPage.php:653
+msgid "Back"
+msgstr ""
+
+#: src/Operator/Words.php:46
+#: src/Options/Admin/AdminStrings.php:28
+msgid "Close"
+msgstr ""
+
+#: src/Operator/Words.php:47
+#: src/Options/Admin/AdminStrings.php:27
+msgid "Cancel"
+msgstr ""
+
+#: src/Operator/Words.php:48
+msgid "Print again"
+msgstr ""
+
+#: src/Operator/Words.php:49
+msgid "Printed"
+msgstr ""
+
+#. translators: %s: time.
+#: src/Operator/Words.php:51
+#, php-format
+msgid "Printed %s"
+msgstr ""
+
+#: src/Operator/Words.php:52
+msgid "Not printed"
+msgstr ""
+
+#: src/Operator/Words.php:53
+msgid "Did it print?"
+msgstr ""
+
+#: src/Operator/Words.php:54
+msgid "A browser cannot tell whether the printer printed. Mark it printed once you have the paper."
+msgstr ""
+
+#: src/Operator/Words.php:55
+msgid "Yes, mark printed"
+msgstr ""
+
+#: src/Operator/Words.php:56
+msgid "Print bake list"
+msgstr ""
+
+#: src/Operator/Words.php:57
+msgid "Print order sheet"
+msgstr ""
+
+#: src/Operator/Words.php:58
+msgid "Print order sheets"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Operator/Words.php:60
+#, php-format
+msgid "Order sheets to print: %d"
+msgstr ""
+
+#: src/Operator/Words.php:62
+#: src/Setup/Overview.php:89
+msgid "Today"
+msgstr ""
+
+#: src/Operator/Words.php:63
+#: src/Privacy/Privacy.php:109
+#: src/Woo/OrderDisplay.php:111
+#: src/Woo/OrderDisplay.php:116
+#: src/Woo/OrdersList.php:54
+#: src/Woo/OrdersList.php:58
+#: src/Woo/OrdersList.php:156
+#: src/Woo/OrdersList.php:157
+msgid "Due date"
+msgstr ""
+
+#: src/Operator/Words.php:64
+msgid "Previous day"
+msgstr ""
+
+#: src/Operator/Words.php:65
+msgid "Next day"
+msgstr ""
+
+#: src/Operator/Words.php:66
+msgid "Closed day"
+msgstr ""
+
+#. translators: %d: number of units.
+#: src/Operator/Words.php:68
+#, php-format
+msgid "Units to make: %d"
+msgstr ""
+
+#. translators: 1: units to make, 2: the bakery's daily limit.
+#: src/Operator/Words.php:70
+#, php-format
+msgid "Units to make: %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Operator/Words.php:72
+#: src/Operator/Words.php:149
+#, php-format
+msgid "Orders: %d"
+msgstr ""
+
+#: src/Operator/Words.php:73
+msgid "Nothing to bake for this day"
+msgstr ""
+
+#: src/Operator/Words.php:74
+msgid "Orders show here once customers choose this date and pay."
+msgstr ""
+
+#: src/Operator/Words.php:75
+#: templates/print/bake-list.php:47
+msgid "Totals"
+msgstr ""
+
+#. translators: 1: units to make, 2: daily limit.
+#: src/Operator/Words.php:77
+#: src/Setup/Overview.php:88
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#. translators: 1: option name, 2: number of units.
+#: src/Operator/Words.php:79
+#, php-format
+msgid "%1$s × %2$d"
+msgstr ""
+
+#. translators: %d: number of order lines.
+#: src/Operator/Words.php:81
+#, php-format
+msgid "With a message: %d"
+msgstr ""
+
+#: src/Operator/Words.php:82
+msgid "Any time"
+msgstr ""
+
+#: src/Operator/Words.php:83
+msgid "Alerts"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Operator/Words.php:85
+#, php-format
+msgid "Orders their date had no room for: %d"
+msgstr ""
+
+#. translators: %d: number of limits.
+#: src/Operator/Words.php:87
+#, php-format
+msgid "Over a daily limit on this day: %d"
+msgstr ""
+
+#: src/Operator/Words.php:88
+msgid "Date was full"
+msgstr ""
+
+#. translators: %s: order total with currency.
+#: src/Operator/Words.php:90
+#, php-format
+msgid "%s due on collection"
+msgstr ""
+
+#. translators: %s: order total with currency.
+#: src/Operator/Words.php:92
+#, php-format
+msgid "%s due on delivery"
+msgstr ""
+
+#: src/Operator/Words.php:93
+msgid "Paid"
+msgstr ""
+
+#: src/Operator/Words.php:94
+msgid "Note"
+msgstr ""
+
+#. translators: %s: status name.
+#: src/Operator/Words.php:96
+#, php-format
+msgid "Mark %s"
+msgstr ""
+
+#. translators: %s: status name.
+#: src/Operator/Words.php:98
+#, php-format
+msgid "Back to %s"
+msgstr ""
+
+#. translators: %s: status name.
+#: src/Operator/Words.php:108
+#, php-format
+msgid "Marked %s"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: src/Operator/Words.php:110
+#, php-format
+msgid "New orders: %d"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Operator/Words.php:112
+#: templates/print/order-sheets.php:36
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: src/Operator/Words.php:113
+msgid "Change status"
+msgstr ""
+
+#: src/Operator/Words.php:114
+#: templates/print/order-sheets.php:62
+msgid "Customer"
+msgstr ""
+
+#: src/Operator/Words.php:115
+msgid "Call"
+msgstr ""
+
+#: src/Operator/Words.php:116
+msgid "Pickup at the bakery"
+msgstr ""
+
+#: src/Operator/Words.php:117
+#: templates/print/order-sheets.php:69
+msgid "Customer note"
+msgstr ""
+
+#: src/Operator/Words.php:118
+msgid "Total"
+msgstr ""
+
+#: src/Operator/Words.php:119
+msgid "Open in WooCommerce"
+msgstr ""
+
+#: src/Operator/Words.php:120
+#: src/Setup/Overview.php:76
+#: templates/print/bake-list.php:94
+msgid "To make"
+msgstr ""
+
+#: src/Operator/Words.php:121
+#: templates/print/order-sheets.php:74
+msgid "Also in this order"
+msgstr ""
+
+#. translators: %d: quantity.
+#: src/Operator/Words.php:123
+#, php-format
+msgid "%d ×"
+msgstr ""
+
+#: src/Operator/Words.php:124
+msgid "Exactly as typed"
+msgstr ""
+
+#: src/Operator/Words.php:125
+#: src/Woo/AdminOrderPanel.php:106
+msgid "History"
+msgstr ""
+
+#: src/Operator/Words.php:126
+msgid "No status changes yet."
+msgstr ""
+
+#. translators: 1: previous status, 2: new status.
+#: src/Operator/Words.php:128
+#, php-format
+msgid "%1$s → %2$s"
+msgstr ""
+
+#: src/Operator/Words.php:129
+#: src/Woo/AdminOrderPanel.php:185
+msgid "Move to another date"
+msgstr ""
+
+#: src/Operator/Words.php:130
+msgid "New date"
+msgstr ""
+
+#: src/Operator/Words.php:131
+#: src/Privacy/Privacy.php:110
+#: src/Woo/AdminOrderPanel.php:189
+msgid "Time"
+msgstr ""
+
+#: src/Operator/Words.php:132
+msgid "No time"
+msgstr ""
+
+#: src/Operator/Words.php:133
+msgid "Move order"
+msgstr ""
+
+#: src/Operator/Words.php:134
+msgid "Order moved"
+msgstr ""
+
+#: src/Operator/Words.php:135
+msgid "The order already has that date."
+msgstr ""
+
+#: src/Operator/Words.php:136
+msgid "That day is full"
+msgstr ""
+
+#: src/Operator/Words.php:137
+msgid "Moving this order there puts the day over its limit. The change is recorded with your name."
+msgstr ""
+
+#: src/Operator/Words.php:138
+#: src/Woo/AdminOrderPanel.php:197
+msgid "Add even though the day is full"
+msgstr ""
+
+#: src/Operator/Words.php:140
+msgid "Earlier"
+msgstr ""
+
+#: src/Operator/Words.php:141
+msgid "Later"
+msgstr ""
+
+#. translators: %d: number of units.
+#: src/Operator/Words.php:143
+#, php-format
+msgid "Units: %d"
+msgstr ""
+
+#. translators: 1: units booked, 2: daily limit.
+#: src/Operator/Words.php:145
+#, php-format
+msgid "Units: %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of units.
+#: src/Operator/Words.php:147
+#, php-format
+msgid "In carts: %d"
+msgstr ""
+
+#: src/Operator/Words.php:150
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Full"
+msgstr ""
+
+#: src/Operator/Words.php:151
+msgid "Over the limit"
+msgstr ""
+
+#: src/Operator/Words.php:152
+msgid "Closed weekday"
+msgstr ""
+
+#. translators: %s: reason.
+#: src/Operator/Words.php:154
+#, php-format
+msgid "Closed: %s"
+msgstr ""
+
+#: src/Operator/Words.php:155
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Closed"
+msgstr ""
+
+#: src/Operator/Words.php:156
+msgid "Open bake list"
+msgstr ""
+
+#: src/Operator/Words.php:157
+#: src/Options/Admin/Screens.php:44
+msgid "Closed days"
+msgstr ""
+
+#: src/Operator/Words.php:158
+msgid "No closed days in these weeks."
+msgstr ""
+
+#. translators: 1: first day, 2: last day.
+#: src/Operator/Words.php:160
+#, php-format
+msgid "%1$s to %2$s"
+msgstr ""
+
+#: src/Operator/Words.php:161
+#: src/Options/Admin/AdminStrings.php:134
+msgid "Remove"
+msgstr ""
+
+#: src/Operator/Words.php:162
+msgid "Closed day removed"
+msgstr ""
+
+#: src/Operator/Words.php:163
+msgid "Add a closed day"
+msgstr ""
+
+#: src/Operator/Words.php:164
+#: src/Options/Admin/AdminStrings.php:124
+msgid "First day"
+msgstr ""
+
+#: src/Operator/Words.php:165
+#: src/Options/Admin/AdminStrings.php:125
+msgid "Last day"
+msgstr ""
+
+#: src/Operator/Words.php:166
+msgid "Leave empty for one day."
+msgstr ""
+
+#: src/Operator/Words.php:167
+#: src/Options/Admin/AdminStrings.php:132
+msgid "Reason"
+msgstr ""
+
+#: src/Operator/Words.php:168
+msgid "Closed day added"
+msgstr ""
+
+#: src/Operator/Words.php:169
+msgid "Orders already due on a closed day keep their date."
+msgstr ""
+
+#. translators: %s: user name and role.
+#: src/Operator/Words.php:172
+#, php-format
+msgid "Signed in as %s"
+msgstr ""
+
+#: src/Operator/Words.php:173
+msgid "Bakery in WordPress admin"
+msgstr ""
+
+#: src/Operator/Words.php:174
+msgid "Orders in WooCommerce"
+msgstr ""
+
+#: src/Operator/Words.php:175
+#: src/Options/Admin/SettingsLabels.php:72
+msgid "Sound on new orders"
+msgstr ""
+
+#: src/Operator/Words.php:176
+msgid "On"
+msgstr ""
+
+#: src/Operator/Words.php:177
+msgid "Off"
+msgstr ""
+
+#: src/Operator/Words.php:178
+msgid "Sign out"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: src/Operator/Words.php:180
+#, php-format
+msgid "Changes waiting to sync: %d. Signing out deletes them from this device."
+msgstr ""
+
+#. translators: %s: version number.
+#: src/Operator/Words.php:182
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:26
+msgid "Actions"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:29
+msgid "Someone else changed this. Reload to see the latest version, then make your change again."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:31
+msgid "Delete"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:32
+msgid "Edit"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:33
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:34
+msgid "This does not fit the other values."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:35
+msgid "Check this value."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:36
+msgid "The last day cannot be before the first day."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:37
+msgid "These days are already over. Choose a day from today on."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:38
+msgid "This is out of range."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:39
+msgid "This is required."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:40
+msgid "This is too long."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:41
+msgid "This screen could not load"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:43
+msgid "Reload the latest version"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:45
+msgid "Not saved"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:47
+msgid "Activate"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:48
+msgid "Active"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:49
+msgid "Add option group"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:50
+msgid "Add option"
+msgstr ""
+
+#. translators: %s: a price, e.g. £2.00.
+#: src/Options/Admin/AdminStrings.php:52
+#, php-format
+msgid "adds %s"
+msgstr ""
+
+#. translators: 1: a list of option names, 2: how many more options there are.
+#: src/Options/Admin/AdminStrings.php:54
+#, php-format
+msgid "%1$s and %2$d more"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:55
+msgid "Asks for"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:56
+msgid "Chosen when the page opens"
+msgstr ""
+
+#. translators: %s: option group name.
+#: src/Options/Admin/AdminStrings.php:58
+#, php-format
+msgid "Delete “%s”? Products that use it stop asking for it. Orders already placed keep what was chosen."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:59
+msgid "Deactivate"
+msgstr ""
+
+#. translators: %s: option group name.
+#: src/Options/Admin/AdminStrings.php:61
+#, php-format
+msgid "Delete %s"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:62
+msgid "Edit option group"
+msgstr ""
+
+#. translators: %s: option group name.
+#: src/Options/Admin/AdminStrings.php:64
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:65
+msgid "Option group activated."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:66
+msgid "Option group deactivated. Product pages no longer ask for it."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:67
+msgid "Option group deleted."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:68
+msgid "Ask for this on product pages"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:69
+msgid "Turn off to stop asking without removing the group from its products."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:70
+msgid "Option group saved."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:71
+msgid "An option group is something a product page asks the customer: one choice, several choices or a typed message. Make a group once and attach it to products in the Bakery tab of the product editor."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:72
+msgid "Inactive"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:73
+msgid "Kind"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:74
+msgid "Several choices"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:75
+msgid "One choice"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:76
+msgid "Typed text"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:77
+msgid "Label for customers"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:78
+msgid "Shown on the product page, for example “Flavour”. Leave empty to use the name."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:79
+msgid "The most cannot be lower than the fewest."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:80
+msgid "Most characters"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:81
+msgid "From 1 to 500."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:82
+msgid "Most choices"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:83
+msgid "0 means any number."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:84
+msgid "Fewest choices"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:85
+msgid "0 means the customer can leave it empty."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:86
+msgid "Move down"
+msgstr ""
+
+#. translators: %s: option group name.
+#: src/Options/Admin/AdminStrings.php:88
+#, php-format
+msgid "Move %s down"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:89
+msgid "Move up"
+msgstr ""
+
+#. translators: %s: option group name.
+#: src/Options/Admin/AdminStrings.php:91
+#, php-format
+msgid "Move %s up"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:92
+msgid "Name"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:93
+msgid "For staff, for example “Sponge flavours”."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:94
+msgid "No option groups yet. Add one for flavours, sizes or a message on the cake."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:95
+msgid "No options on offer"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:96
+msgid "On offer"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:97
+msgid "Option"
+msgstr ""
+
+#. translators: %d: position of the option in the list, starting at 1.
+#: src/Options/Admin/AdminStrings.php:99
+#, php-format
+msgid "Option %d"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:100
+#: templates/print/bake-list.php:49
+msgid "Options"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:101
+msgid "More options are chosen when the page opens than a customer may choose."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:102
+msgid "Add at least one option."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:103
+msgid "Order saved."
+msgstr ""
+
+#. translators: %s: currency symbol, e.g. £.
+#: src/Options/Admin/AdminStrings.php:105
+#, php-format
+msgid "Adds to the price (%s)"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:106
+msgid "Remove option"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:107
+msgid "Required"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:108
+msgid "Customers must answer"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:109
+msgid "Save option group"
+msgstr ""
+
+#. translators: %s: the label customers see.
+#: src/Options/Admin/AdminStrings.php:111
+#, php-format
+msgid "Customers see “%s”"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:112
+msgid "Status"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:113
+msgid "Added when the customer types anything. Leave empty for no charge."
+msgstr ""
+
+#. translators: %d: number of characters.
+#: src/Options/Admin/AdminStrings.php:115
+#, php-format
+msgid "Up to %d characters"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:117
+msgid "Add closed days"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:118
+msgid "Closed days removed. Customers can choose these dates again."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:119
+msgid "Closed days saved."
+msgstr ""
+
+#. translators: %s: time zone name, e.g. Europe/London.
+#: src/Options/Admin/AdminStrings.php:121
+#, php-format
+msgid "Holidays and other days you take no orders for. Customers cannot choose these dates; orders already due on them keep their date. Days are in the store’s time zone (%s)."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:122
+msgid "Remove these closed days? Customers can choose these dates again."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:123
+msgid "Edit closed days"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:126
+msgid "The same as the first day for a single day."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:127
+msgid "Length"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Options/Admin/AdminStrings.php:129
+#, php-format
+msgid "%d days"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:130
+msgid "No closed days coming up."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:131
+msgid "1 day"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:133
+msgid "For staff only, for example “Bank holiday”."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:135
+msgid "Save closed days"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:136
+msgid "Show the last 90 days too"
+msgstr ""
+
+#. translators: %s: the lines that are not valid, comma separated.
+#: src/Options/Admin/AdminStrings.php:139
+#, php-format
+msgid "These are not times: %s. Write each as 10:00-12:00."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:141
+#: src/Setup/SetupPage.php:381
+msgid "LogicWeft Dispatch is active on this site too. Both plugins ask for a date at checkout, so customers are asked twice. Use one of them for the checkout date."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:142
+msgid "Two plugins ask for a date at checkout"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:144
+msgid "Nothing to set on this tab."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:145
+msgid "Notice"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:146
+msgid "Hours or days"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:147
+msgid "With no day ticked, every day is saved as open."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:148
+msgid "Save settings"
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:149
+msgid "Settings saved."
+msgstr ""
+
+#: src/Options/Admin/AdminStrings.php:150
+msgid "Settings sections"
+msgstr ""
+
+#. translators: %d: number of changed settings.
+#: src/Options/Admin/AdminStrings.php:152
+#, php-format
+msgid "%d unsaved changes"
+msgstr ""
+
+#: src/Options/Admin/Screens.php:98
+msgid "This screen needs JavaScript."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:59
+msgid "Every product is made to order"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:59
+msgid "Every order needs a pickup or delivery date. When this is off, only products marked “Made to order” in the product editor need one."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:60
+msgid "Date requests per visitor (10 minutes)"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:60
+msgid "Protects the checkout from abuse. 0 turns the limit off."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:61
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:61
+msgid "Removes option groups, closed days, held dates and settings when the plugin is deleted. WooCommerce orders and products stay."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:62
+#: src/Setup/SetupPage.php:338
+msgid "Usual notice"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:62
+msgid "How long before the day starts an order must be placed, for products that set no notice of their own. Up to 60 days."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:63
+msgid "The bakery’s day starts at"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:63
+msgid "Notice is counted back from this time on the chosen date. With 48 hours’ notice and 09:00, an order for Friday must arrive by Wednesday 09:00."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:64
+msgid "Days ahead customers can choose"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:64
+msgid "The last date offered, counted in days after today."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:65
+msgid "Days of the week you take orders for"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:65
+msgid "Customers cannot choose a date on the other days. Use Closed days for holidays."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:66
+msgid "Units per day for the whole bakery"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:66
+msgid "The most made-to-order units across all products for one day. 0 means no limit. A product can also have a limit of its own."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:67
+msgid "Hold a date during checkout (minutes)"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:67
+msgid "How long a chosen date stays held for the customer while they pay."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:68
+msgid "Order statuses that keep their date"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:68
+msgid "An order in one of these statuses counts toward its day’s limit."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:69
+#: src/Setup/SetupPage.php:408
+msgid "Pickup times"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:69
+msgid "One per line, as 10:00-12:00. Customers who collect choose one. Leave empty to ask for a date only."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:70
+#: src/Setup/SetupPage.php:409
+msgid "Delivery times"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:70
+msgid "One per line, as 14:00-17:00. Customers who have their order delivered choose one. Leave empty to ask for a date only."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:71
+msgid "Operator App address"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:71
+msgid "The part after your site address, for example bakery-app."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:72
+msgid "The bake list plays a sound when an order arrives."
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:73
+msgid "Complete the order on handover"
+msgstr ""
+
+#: src/Options/Admin/SettingsLabels.php:73
+msgid "Sets the WooCommerce order to Completed when it is collected or delivered."
+msgstr ""
+
+#: src/Options/CartOptions.php:116
+msgid "Your session expired. Reload the page and choose your options again."
+msgstr ""
+
+#. translators: 1: product name, 2: what is wrong, a full sentence such as "Choose an option for “Flavour”."
+#: src/Options/CartOptions.php:311
+#, php-format
+msgid "“%1$s” cannot be ordered as it is in your cart. %2$s Remove it and add it again from its page."
+msgstr ""
+
+#. translators: %s: what the customer is asked for, e.g. "Message on the cake".
+#: src/Options/Messages.php:31
+#, php-format
+msgid "Fill in “%s”."
+msgstr ""
+
+#. translators: %s: what the customer is asked for, e.g. "Flavour".
+#: src/Options/Messages.php:34
+#, php-format
+msgid "Choose an option for “%s”."
+msgstr ""
+
+#. translators: 1: number of options, 2: what the customer is asked for, e.g. "Toppings".
+#: src/Options/Messages.php:38
+#, php-format
+msgid "Choose at least %1$d option for “%2$s”."
+msgid_plural "Choose at least %1$d options for “%2$s”."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of options, 2: what the customer is asked for, e.g. "Toppings".
+#: src/Options/Messages.php:45
+#, php-format
+msgid "Choose no more than %1$d option for “%2$s”."
+msgid_plural "Choose no more than %1$d options for “%2$s”."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: what the customer is asked for, e.g. "Message on the cake", 2: number of characters.
+#: src/Options/Messages.php:52
+#, php-format
+msgid "“%1$s” can be %2$d character at most."
+msgid_plural "“%1$s” can be %2$d characters at most."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: what the customer is asked for, e.g. "Flavour".
+#: src/Options/Messages.php:58
+#, php-format
+msgid "A choice for “%s” is no longer available. Choose again."
+msgstr ""
+
+#: src/Options/ProductPage.php:152
+msgid "Select options"
+msgstr ""
+
+#. translators: %s: a price added to the product's price, e.g. £2.50.
+#: src/Options/ProductPage.php:255
+#: src/Options/ProductPage.php:257
+#, php-format
+msgid "+%s"
+msgstr ""
+
+#. translators: %d: number of options.
+#: src/Options/ProductPage.php:282
+#, php-format
+msgid "Choose %d."
+msgid_plural "Choose %d."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: fewest options, 2: most options.
+#: src/Options/ProductPage.php:286
+#, php-format
+msgid "Choose %1$d to %2$d."
+msgstr ""
+
+#. translators: %d: number of options.
+#: src/Options/ProductPage.php:290
+#, php-format
+msgid "Choose at least %d."
+msgid_plural "Choose at least %d."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of options.
+#: src/Options/ProductPage.php:294
+#, php-format
+msgid "Choose up to %d."
+msgid_plural "Choose up to %d."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Printing/PrintPage.php:61
+msgid "You do not have permission to print this."
+msgstr ""
+
+#: src/Printing/PrintPage.php:185
+msgid "Order sheets"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:32
+msgid "Orders made for a date"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:33
+msgid "Suggested text. Change it to match how your bakery takes and hands over orders."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:34
+msgid "Suggested text:"
+msgstr ""
+
+#: src/Privacy/PolicyText.php:35
+msgid "When you order something we make for a date, we keep the pickup or delivery date and time you chose with your order, together with how far the order has got (new, in progress, ready, collected or delivered) and when that changed. We use this to make your order on time and to know how much we have to make each day."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:36
+msgid "We keep the options you chose for each item, such as a size or a flavour, and anything you type for us, such as the message on a cake. Please do not type more personal information into a message than you want written on the cake."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:37
+msgid "Our staff see your name, phone number, order notes, options and message, and for a delivery your address, so they can make your order and hand it over. If a member of staff taps your phone number, it is opened in the phone app of their own device."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:38
+msgid "While you check out, we hold the date you chose for a few minutes so that it cannot be sold to someone else. The hold records the date and time you chose, which products and how many, a code made from your shopping session (not your name or contact details) and, once you place the order, its order number. It is deleted when your order is booked, or when it runs out after a few minutes."
+msgstr ""
+
+#: src/Privacy/PolicyText.php:39
+msgid "You can ask for a copy of the data we hold about you, or ask us to erase it. When we erase it, the messages and other text you typed for finished orders are removed; for an order we still have to make they are kept until it is handed over. The date, status and chosen options of past orders stay, without your details, so our records of how much we made each day stay correct. Orders and invoices are kept as the law requires."
+msgstr ""
+
+#: src/Privacy/Privacy.php:65
+#: src/Privacy/Privacy.php:121
+msgid "Bakery order dates and cake options"
+msgstr ""
+
+#: src/Privacy/Privacy.php:80
+msgid "Messages on cakes and other typed options"
+msgstr ""
+
+#: src/Privacy/Privacy.php:108
+#: templates/print/bake-list.php:94
+msgid "Order"
+msgstr ""
+
+#: src/Privacy/Privacy.php:111
+#: templates/print/order-sheets.php:60
+msgid "Method"
+msgstr ""
+
+#: src/Privacy/Privacy.php:112
+msgid "Bakery status"
+msgstr ""
+
+#: src/Privacy/Privacy.php:113
+msgid "Status changed"
+msgstr ""
+
+#: src/Privacy/Privacy.php:114
+msgid "Date held until"
+msgstr ""
+
+#: src/Privacy/Privacy.php:122
+msgid "The pickup or delivery date of your orders, how far each got, and the options and messages you chose for each item."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Privacy/Privacy.php:157
+#, php-format
+msgid "Order #%s is still to be made, so the text typed for it was kept. Erase again once it is handed over or cancelled."
+msgstr ""
+
+#: src/Privacy/Privacy.php:166
+msgid "The due date, bakery status and chosen options of each order were kept without personal data, so the bakery's day counts stay correct. The orders themselves are handled by WooCommerce."
+msgstr ""
+
+#. translators: 1: required PHP version, 2: running PHP version.
+#: src/Requirements.php:34
+#, php-format
+msgid "LogicWeft Bakery needs PHP %1$s or later; this site runs %2$s."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: running WordPress version.
+#: src/Requirements.php:38
+#, php-format
+msgid "LogicWeft Bakery needs WordPress %1$s or later; this site runs %2$s."
+msgstr ""
+
+#: src/Requirements.php:41
+msgid "LogicWeft Bakery needs WooCommerce. Install and activate WooCommerce."
+msgstr ""
+
+#. translators: 1: required WooCommerce version, 2: running WooCommerce version.
+#: src/Requirements.php:44
+#, php-format
+msgid "LogicWeft Bakery needs WooCommerce %1$s or later; this site runs %2$s."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:45
+msgid "Someone else changed this. The latest version is shown."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:61
+msgid "Check the highlighted fields."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:73
+msgid "That item no longer exists."
+msgstr ""
+
+#: src/Rest/AdminResponses.php:80
+#: src/Setup/SetupPage.php:155
+msgid "That could not be saved. Try again."
+msgstr ""
+
+#: src/Rest/OpsCalendarController.php:144
+msgid "Check the dates of the closed period."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:34
+msgid "Someone else changed this order. Check it and try again."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:35
+msgid "The order cannot move to that status from where it is now."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:36
+msgid "Your role cannot make that change."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:37
+msgid "This order is finished and cannot be moved."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:38
+msgid "This order was paid after its date filled up. Move it to another date or add it to the day first."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:39
+msgid "Someone is changing this order right now. Try again."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:41
+msgid "That change was not saved."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:49
+msgid "That order was not found."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:56
+msgid "This is not available on this site yet."
+msgstr ""
+
+#: src/Rest/OpsErrors.php:70
+msgid "Pick a valid date."
+msgstr ""
+
+#: src/Rest/OpsFeedController.php:39
+msgid "Sequence number the app already has."
+msgstr ""
+
+#: src/Rest/OpsFeedController.php:40
+msgid "Only these event types."
+msgstr ""
+
+#: src/Rest/Permissions.php:38
+#: src/Rest/Permissions.php:55
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: src/Rest/PublicRateLimit.php:39
+msgid "Too many attempts. Wait a few minutes and try again."
+msgstr ""
+
+#: src/Settings/Settings.php:77
+msgid "General"
+msgstr ""
+
+#: src/Settings/Settings.php:78
+msgid "Dates and limits"
+msgstr ""
+
+#: src/Settings/Settings.php:79
+msgid "Time windows"
+msgstr ""
+
+#: src/Settings/Settings.php:80
+msgid "Operator App"
+msgstr ""
+
+#: src/Setup/Checks.php:103
+msgid "Locations not covered by your other zones"
+msgstr ""
+
+#. translators: 1: shipping method name, 2: shipping zone name.
+#: src/Setup/Checks.php:107
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: src/Setup/Checks.php:111
+msgid "Local pickup (WooCommerce checkout block)"
+msgstr ""
+
+#: src/Setup/Overview.php:46
+msgid "Setup"
+msgstr ""
+
+#: src/Setup/Overview.php:48
+msgid "Setup is finished."
+msgstr ""
+
+#. translators: 1: steps done, 2: all steps.
+#: src/Setup/Overview.php:51
+#, php-format
+msgid "%1$d of %2$d steps done: how you sell, pickup and delivery, your first made-to-order product, staff, and a demo bakery to try it with."
+msgstr ""
+
+#: src/Setup/Overview.php:55
+msgid "The demo bakery is loaded. Remove it before you take real orders."
+msgstr ""
+
+#: src/Setup/Overview.php:61
+msgid "Review setup"
+msgstr ""
+
+#: src/Setup/Overview.php:61
+msgid "Continue setup"
+msgstr ""
+
+#: src/Setup/Overview.php:61
+msgid "Start setup"
+msgstr ""
+
+#: src/Setup/Overview.php:78
+msgid "Day"
+msgstr ""
+
+#: src/Setup/Overview.php:78
+#: templates/print/bake-list.php:92
+msgid "Orders"
+msgstr ""
+
+#: src/Setup/Overview.php:78
+#: templates/print/bake-list.php:49
+msgid "Units"
+msgstr ""
+
+#: src/Setup/Overview.php:78
+msgid "Still to finish"
+msgstr ""
+
+#: src/Setup/Overview.php:89
+msgid "Tomorrow"
+msgstr ""
+
+#: src/Setup/Overview.php:91
+msgid "(closed)"
+msgstr ""
+
+#: src/Setup/Overview.php:98
+msgid "Open in the Operator App"
+msgstr ""
+
+#: src/Setup/Overview.php:104
+msgid "Units are the made-to-order items of the orders due that day. \"Still to finish\" counts orders that are new or in progress."
+msgstr ""
+
+#: src/Setup/Overview.php:114
+msgid "Operator App (bake list, orders, calendar)"
+msgstr ""
+
+#: src/Setup/Overview.php:122
+msgid "Products (each product's Bakery tab: made to order, notice, daily limit, option groups)"
+msgstr ""
+
+#: src/Setup/Overview.php:125
+msgid "WooCommerce orders (with the due date column)"
+msgstr ""
+
+#: src/Setup/Overview.php:130
+msgid "Go to"
+msgstr ""
+
+#: src/Setup/SetupPage.php:109
+#: src/Setup/SetupPage.php:335
+msgid "How you sell"
+msgstr ""
+
+#: src/Setup/SetupPage.php:110
+#: src/Setup/SetupPage.php:303
+#: src/Setup/SetupPage.php:377
+msgid "Pickup and delivery"
+msgstr ""
+
+#: src/Setup/SetupPage.php:111
+msgid "First product"
+msgstr ""
+
+#: src/Setup/SetupPage.php:112
+msgid "Staff"
+msgstr ""
+
+#: src/Setup/SetupPage.php:113
+msgid "Demo bakery"
+msgstr ""
+
+#: src/Setup/SetupPage.php:114
+msgid "Finish"
+msgstr ""
+
+#: src/Setup/SetupPage.php:138
+msgid "You are not allowed to set up the bakery."
+msgstr ""
+
+#: src/Setup/SetupPage.php:147
+#: src/Setup/SetupPage.php:680
+msgid "That step does not exist."
+msgstr ""
+
+#: src/Setup/SetupPage.php:155
+msgid "The demo bakery could not be loaded, and nothing of it was kept. Try again."
+msgstr ""
+
+#: src/Setup/SetupPage.php:158
+msgid "Your bakery is set up."
+msgstr ""
+
+#: src/Setup/SetupPage.php:164
+msgid "Step skipped. You can come back to it any time."
+msgstr ""
+
+#: src/Setup/SetupPage.php:165
+msgid "Demo bakery removed."
+msgstr ""
+
+#: src/Setup/SetupPage.php:166
+msgid "Demo bakery loaded: products, option groups, a closed day and orders for the next two weeks at every stage. Open the Operator App to try it."
+msgstr ""
+
+#: src/Setup/SetupPage.php:167
+msgid "Saved."
+msgstr ""
+
+#: src/Setup/SetupPage.php:202
+msgid "A few minutes. You can change everything later under Bakery and in its settings."
+msgstr ""
+
+#: src/Setup/SetupPage.php:204
+msgid "Setup steps"
+msgstr ""
+
+#: src/Setup/SetupPage.php:286
+msgid "WooCommerce version"
+msgstr ""
+
+#: src/Setup/SetupPage.php:287
+msgid "WordPress version"
+msgstr ""
+
+#: src/Setup/SetupPage.php:288
+msgid "PHP version"
+msgstr ""
+
+#: src/Setup/SetupPage.php:289
+msgid "Order storage"
+msgstr ""
+
+#: src/Setup/SetupPage.php:290
+msgid "Checkout type"
+msgstr ""
+
+#: src/Setup/SetupPage.php:291
+msgid "Theme"
+msgstr ""
+
+#: src/Setup/SetupPage.php:292
+msgid "Pretty permalinks (the Operator App needs them)"
+msgstr ""
+
+#: src/Setup/SetupPage.php:293
+msgid "Shop visible to visitors"
+msgstr ""
+
+#: src/Setup/SetupPage.php:294
+msgid "WooCommerce checkout page"
+msgstr ""
+
+#: src/Setup/SetupPage.php:295
+msgid "A made-to-order product"
+msgstr ""
+
+#: src/Setup/SetupPage.php:296
+msgid "Shipping methods"
+msgstr ""
+
+#: src/Setup/SetupPage.php:299
+msgid "WordPress posts (supported)"
+msgstr ""
+
+#: src/Setup/SetupPage.php:300
+msgid "High-performance order storage (supported)"
+msgstr ""
+
+#: src/Setup/SetupPage.php:301
+msgid "Block"
+msgstr ""
+
+#: src/Setup/SetupPage.php:302
+msgid "Classic"
+msgstr ""
+
+#: src/Setup/SetupPage.php:304
+msgid "Pickup only"
+msgstr ""
+
+#: src/Setup/SetupPage.php:305
+msgid "Delivery only"
+msgstr ""
+
+#: src/Setup/SetupPage.php:306
+msgid "None: every order is collected at the bakery"
+msgstr ""
+
+#: src/Setup/SetupPage.php:310
+msgid "Site checks"
+msgstr ""
+
+#: src/Setup/SetupPage.php:318
+msgid "Not yet"
+msgstr ""
+
+#: src/Setup/SetupPage.php:318
+msgid "Needs attention"
+msgstr ""
+
+#: src/Setup/SetupPage.php:336
+msgid "These decide which dates a customer can choose at checkout for a made-to-order product. Each product can have its own notice and its own daily limit later."
+msgstr ""
+
+#: src/Setup/SetupPage.php:340
+msgid "How long before the day an order must be placed. Up to 60 days."
+msgstr ""
+
+#: src/Setup/SetupPage.php:343
+msgid "The bakery's day starts at"
+msgstr ""
+
+#. translators: %s: the site's time zone, e.g. Europe/London.
+#: src/Setup/SetupPage.php:348
+#, php-format
+msgid "The notice is counted back from this time on the day the order is due. Times follow your site's time zone (%s)."
+msgstr ""
+
+#: src/Setup/SetupPage.php:354
+msgid "Open on"
+msgstr ""
+
+#: src/Setup/SetupPage.php:354
+msgid "Days the bakery takes orders for"
+msgstr ""
+
+#: src/Setup/SetupPage.php:365
+msgid "Customers cannot choose a day you leave out. Holidays go under Bakery → Closed days."
+msgstr ""
+
+#: src/Setup/SetupPage.php:366
+msgid "Days ahead customers can order"
+msgstr ""
+
+#: src/Setup/SetupPage.php:367
+msgid "Most units the bakery makes in a day"
+msgstr ""
+
+#: src/Setup/SetupPage.php:367
+msgid "Counts every made-to-order unit. 0 means no limit for the whole bakery."
+msgstr ""
+
+#: src/Setup/SetupPage.php:378
+msgid "The customer chooses pickup or delivery as a WooCommerce shipping method, and the date picker then asks for a pickup date or a delivery date. Delivery areas and fees are your WooCommerce shipping zones. A shop with no shipping method at all treats every order as a pickup."
+msgstr ""
+
+#: src/Setup/SetupPage.php:388
+msgid "none yet"
+msgstr ""
+
+#: src/Setup/SetupPage.php:391
+msgid "Pickup methods:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:392
+msgid "Delivery methods:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:401
+msgid "Open WooCommerce's shipping settings"
+msgstr ""
+
+#: src/Setup/SetupPage.php:403
+msgid "Time windows (optional)"
+msgstr ""
+
+#: src/Setup/SetupPage.php:404
+msgid "When a method has time windows, the customer also chooses one. One per line, like 10:00-12:00. Leave a box empty to ask for the date only."
+msgstr ""
+
+#: src/Setup/SetupPage.php:428
+msgid "Your first made-to-order product"
+msgstr ""
+
+#: src/Setup/SetupPage.php:429
+msgid "Customers choose a date at checkout only when their cart holds a made-to-order product. Choose one of your products to start with; the others are set up on the Bakery tab of each product."
+msgstr ""
+
+#. translators: %d: number of products.
+#: src/Setup/SetupPage.php:433
+#, php-format
+msgid "%d product is made to order already."
+msgid_plural "%d products are made to order already."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Setup/SetupPage.php:437
+msgid "You are not allowed to change products' bakery rules. Skip this step."
+msgstr ""
+
+#: src/Setup/SetupPage.php:441
+#: templates/print/bake-list.php:49
+msgid "Product"
+msgstr ""
+
+#: src/Setup/SetupPage.php:445
+msgid "You have no products yet."
+msgstr ""
+
+#: src/Setup/SetupPage.php:447
+msgid "Add a product"
+msgstr ""
+
+#: src/Setup/SetupPage.php:450
+msgid "None for now"
+msgstr ""
+
+#: src/Setup/SetupPage.php:457
+msgid "Notice it needs"
+msgstr ""
+
+#. translators: %s: the bakery's usual notice, e.g. "48 hours" or "2 days".
+#: src/Setup/SetupPage.php:465
+#, php-format
+msgid "0 uses the bakery's usual notice (%s)."
+msgstr ""
+
+#: src/Setup/SetupPage.php:466
+msgid "Most of it you make in a day"
+msgstr ""
+
+#: src/Setup/SetupPage.php:466
+msgid "0 means no limit of its own. Variations count together."
+msgstr ""
+
+#: src/Setup/SetupPage.php:468
+msgid "Cake options"
+msgstr ""
+
+#. translators: %d: number of option groups.
+#: src/Setup/SetupPage.php:472
+#, php-format
+msgid "You have %d option group."
+msgid_plural "You have %d option groups."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Setup/SetupPage.php:476
+msgid "Create three option groups to start from (Flavour, Filling, Message on the cake) and put them on the product chosen above"
+msgstr ""
+
+#: src/Setup/SetupPage.php:477
+msgid "None of them adds to the price. Rename them, change their choices and set prices under Bakery → Option groups."
+msgstr ""
+
+#: src/Setup/SetupPage.php:487
+msgid "Your staff"
+msgstr ""
+
+#: src/Setup/SetupPage.php:490
+msgid "Staff work from the Operator App on a tablet or phone: the bake list for each day, each order with its options and message, and the order's status. Its address:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:495
+msgid "Baker: sees the bake list and the orders, prints them and changes an order's status."
+msgstr ""
+
+#: src/Setup/SetupPage.php:496
+msgid "Bakery manager: also moves orders to another date, manages option groups, product rules and closed days."
+msgstr ""
+
+#: src/Setup/SetupPage.php:497
+msgid "Bakery owner: everything, including the settings. Administrators and shop managers can do everything too."
+msgstr ""
+
+#: src/Setup/SetupPage.php:499
+msgid "Give existing users a role here; the role is added beside the ones they have. To add someone new, create their user first under Users → Add New, then come back."
+msgstr ""
+
+#. translators: %d: how many more.
+#: src/Setup/SetupPage.php:505
+#, php-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Setup/SetupPage.php:506
+msgid "Staff already set up:"
+msgstr ""
+
+#: src/Setup/SetupPage.php:509
+msgid "Only an administrator can give users a role. Skip this step, or ask your administrator."
+msgstr ""
+
+#: src/Setup/SetupPage.php:518
+msgid "User"
+msgstr ""
+
+#: src/Setup/SetupPage.php:518
+msgid "Role"
+msgstr ""
+
+#. translators: %d: row number.
+#: src/Setup/SetupPage.php:521
+#, php-format
+msgid "Person %d"
+msgstr ""
+
+#: src/Setup/SetupPage.php:523
+msgid "Choose a user"
+msgstr ""
+
+#: src/Setup/SetupPage.php:523
+msgid "user"
+msgstr ""
+
+#: src/Setup/SetupPage.php:525
+msgid "role"
+msgstr ""
+
+#: src/Setup/SetupPage.php:537
+msgid "Try it with a demo bakery"
+msgstr ""
+
+#: src/Setup/SetupPage.php:539
+msgid "The demo bakery is loaded: its products, option groups, closed day and orders are on your site. Remove it before you take real orders; your own products, settings and orders stay."
+msgstr ""
+
+#: src/Setup/SetupPage.php:540
+msgid "Remove the demo bakery, permanently"
+msgstr ""
+
+#: src/Setup/SetupPage.php:543
+msgid "Load a small demo bakery: a celebration cake in three sizes, a cupcake box and a loaf cake that are made to order, a sourdough loaf that is not, three option groups, one closed day, and about a dozen orders over the next two weeks at every stage, one with a message on the cake. It sends no email, and you can remove it in one step later; your own data stays."
+msgstr ""
+
+#: src/Setup/SetupPage.php:544
+msgid "Loading takes up to a minute: keep this page open until the next step appears."
+msgstr ""
+
+#: src/Setup/SetupPage.php:545
+msgid "Load the demo bakery"
+msgstr ""
+
+#: src/Setup/SetupPage.php:552
+msgid "Check and finish"
+msgstr ""
+
+#: src/Setup/SetupPage.php:554
+msgid "When the checkout page and a made-to-order product are ready, customers choose a date at checkout. Finish now and fix the rest later if you like."
+msgstr ""
+
+#: src/Setup/SetupPage.php:563
+msgid "You are ready to take orders for a date"
+msgstr ""
+
+#: src/Setup/SetupPage.php:567
+msgid "Place a test order from your shop"
+msgstr ""
+
+#: src/Setup/SetupPage.php:569
+msgid "Open the Operator App"
+msgstr ""
+
+#: src/Setup/SetupPage.php:575
+msgid "Go to the Bakery overview"
+msgstr ""
+
+#: src/Setup/SetupPage.php:576
+msgid "Run the setup again"
+msgstr ""
+
+#: src/Setup/SetupPage.php:656
+msgid "Skip for now"
+msgstr ""
+
+#: src/Setup/SetupPage.php:658
+msgid "Finish setup"
+msgstr ""
+
+#: src/Setup/SetupPage.php:658
+msgid "Save and continue"
+msgstr ""
+
+#. translators: %s: list of step names.
+#: src/Setup/SetupPage.php:674
+#, php-format
+msgid "Finish these steps first: %s."
+msgstr ""
+
+#: src/Setup/SetupPage.php:676
+msgid "You are not allowed to change this step."
+msgstr ""
+
+#: src/Setup/SetupPage.php:678
+msgid "This step cannot be skipped."
+msgstr ""
+
+#: src/Setup/SetupPage.php:685
+msgid "Enter the notice as a whole number, up to 60 days (1440 hours)."
+msgstr ""
+
+#: src/Setup/SetupPage.php:686
+msgid "Enter the time the bakery's day starts, like 09:00."
+msgstr ""
+
+#: src/Setup/SetupPage.php:687
+msgid "Choose at least one day the bakery is open."
+msgstr ""
+
+#: src/Setup/SetupPage.php:688
+msgid "Enter how many days ahead customers can order, from 1 to 365."
+msgstr ""
+
+#: src/Setup/SetupPage.php:689
+msgid "Enter the daily limit as a whole number, 0 for none."
+msgstr ""
+
+#: src/Setup/SetupPage.php:690
+msgid "Write each time as a range on its own line, like 10:00-12:00, at most 24 of them."
+msgstr ""
+
+#: src/Setup/SetupPage.php:691
+msgid "Choose a simple or variable product you are allowed to edit."
+msgstr ""
+
+#: src/Setup/SetupPage.php:692
+msgid "The option groups could not be created. Try again."
+msgstr ""
+
+#: src/Setup/SetupPage.php:693
+msgid "Choose a user and a role on each row you fill in."
+msgstr ""
+
+#: src/Setup/SetupPage.php:694
+msgid "Some fields were not valid. Check them and save again."
+msgstr ""
+
+#: src/Setup/StarterGroups.php:51
+msgid "Fillings"
+msgstr ""
+
+#: src/Setup/StarterGroups.php:52
+msgid "Filling"
+msgstr ""
+
+#: src/Setup/StarterGroups.php:57
+msgid "Buttercream"
+msgstr ""
+
+#: src/Setup/StarterGroups.php:60
+msgid "Jam and buttercream"
+msgstr ""
+
+#: src/Setup/StarterGroups.php:61
+msgid "Chocolate ganache"
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:78
+msgid "This order needs no due date: none of its products is made to order."
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:81
+msgid "This order has made-to-order products and no due date yet."
+msgstr ""
+
+#. translators: %s: bake status, e.g. "In progress".
+#: src/Woo/AdminOrderPanel.php:91
+#: src/Woo/AdminOrderPanel.php:222
+#, php-format
+msgid "Status: %s"
+msgstr ""
+
+#. translators: %s: bake status, e.g. "In progress".
+#: src/Woo/AdminOrderPanel.php:91
+msgid "Not booked yet"
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:93
+msgid "Date conflict: the payment arrived after this day filled up. Move the order to another date, or add it to the day anyway."
+msgstr ""
+
+#. translators: %d: number of made-to-order units the order holds on its due date.
+#: src/Woo/AdminOrderPanel.php:97
+#, php-format
+msgid "%d unit booked on this date."
+msgid_plural "%d units booked on this date."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Woo/AdminOrderPanel.php:99
+msgid "The date is not booked yet."
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:109
+msgid "System"
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:148
+msgid "The order has its new due date."
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:185
+msgid "Set a due date"
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:191
+msgid "No time window"
+msgstr ""
+
+#: src/Woo/AdminOrderPanel.php:199
+msgid "The date is saved when you update the order. The notice period for customers does not apply."
+msgstr ""
+
+#. translators: %s: due date, with the time window when there is one.
+#: src/Woo/AdminOrderPanel.php:213
+#, php-format
+msgid "Moved to %s"
+msgstr ""
+
+#. translators: %s: due date.
+#: src/Woo/AdminOrderPanel.php:216
+#, php-format
+msgid "Added to the full day %s"
+msgstr ""
+
+#. translators: %s: due date.
+#: src/Woo/AdminOrderPanel.php:219
+#, php-format
+msgid "Paid late; %s was full"
+msgstr ""
+
+#. translators: A PHP date format that puts the weekday (l) before the site's date format (%s).
+#: src/Woo/Labels.php:37
+#, php-format
+msgctxt "due date format"
+msgid "l, %s"
+msgstr ""
+
+#. translators: 1: date, e.g. Friday, 18 December 2026. 2: time window, e.g. 10:00–12:00.
+#: src/Woo/Labels.php:53
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: src/Woo/Labels.php:62
+msgid "Delivery date"
+msgstr ""
+
+#: src/Woo/Labels.php:62
+msgid "Pickup date"
+msgstr ""
+
+#: src/Woo/OrderDates.php:176
+msgid "The payment arrived after the hold on the due date had run out. The date still had room and is booked again."
+msgstr ""
+
+#: src/Woo/OrderDates.php:338
+msgid "This order's items now need more units than its due date has room for. It keeps the units it had. Move it to another date, or add it to the day anyway."
+msgstr ""
+
+#: src/Woo/OrderDates.php:395
+msgid "That day is full. Choose another date, or add the order even though the day is full."
+msgstr ""
+
+#: src/Woo/OrderDates.php:395
+msgid "That day has just filled up. Please choose another date."
+msgstr ""
+
+#: src/Woo/OrderDates.php:412
+msgid "This order has no due date."
+msgstr ""
+
+#. translators: %s: due date, with the time window when there is one.
+#: src/Woo/OrderDates.php:510
+#, php-format
+msgid "Due date changed to %s."
+msgstr ""
+
+#: src/Woo/OrderDates.php:550
+msgid "None of this order's products is made to order, so it needs no due date."
+msgstr ""
+
+#. translators: %s: due date, with the time window when there is one.
+#: src/Woo/OrderDates.php:590
+#, php-format
+msgid "Due date set to %s."
+msgstr ""
+
+#: src/Woo/OrderDates.php:613
+msgid "Choose a date from today up to a year ahead."
+msgstr ""
+
+#: src/Woo/OrderDates.php:625
+msgid "The bakery is closed on that date. Choose another date."
+msgstr ""
+
+#: src/Woo/OrderDates.php:640
+msgid "The payment arrived after the hold on the due date had run out, and that day is now full. Move this order to another date, or add it to the day anyway."
+msgstr ""
+
+#. translators: %s: "Pickup date" or "Delivery date".
+#: src/Woo/OrderDisplay.php:82
+#, php-format
+msgid "%s:"
+msgstr ""
+
+#: src/Woo/OrderDisplay.php:89
+msgid "Bakery status:"
+msgstr ""
+
+#: src/Woo/OrdersList.php:85
+msgid "Date conflict"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: templates/print/bake-list.php:23
+#, php-format
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: units to make, 2: the bakery's daily limit.
+#: templates/print/bake-list.php:29
+#, php-format
+msgid "%1$d of %2$d units"
+msgstr ""
+
+#. translators: %d: number of units to make.
+#: templates/print/bake-list.php:32
+#, php-format
+msgid "%d unit"
+msgid_plural "%d units"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: order numbers, e.g. "#1203, #1207".
+#: templates/print/bake-list.php:40
+#, php-format
+msgid "Not on this list: paid after the day filled up and waiting for a decision: %s"
+msgstr ""
+
+#: templates/print/bake-list.php:45
+msgid "Nothing to bake for this day."
+msgstr ""
+
+#. translators: %d: number of order lines with a message.
+#: templates/print/bake-list.php:82
+#, php-format
+msgid "%d with a message (see the order)"
+msgid_plural "%d with a message (see the orders)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/print/bake-list.php:103
+msgid "Customer note:"
+msgstr ""
+
+#: templates/print/document.php:24
+msgid "Print"
+msgstr ""
+
+#: templates/print/order-sheets.php:15
+msgid "No orders to print."
+msgstr ""
+
+#. translators: 1: number of this sheet, 2: number of sheets for the order.
+#: templates/print/order-sheets.php:29
+#, php-format
+msgid "Sheet %1$d of %2$d"
+msgstr ""
+
+#: templates/print/order-sheets.php:58
+msgid "Due"
+msgstr ""
+
+#: templates/print/order-sheets.php:65
+msgid "Address"
+msgstr ""
+
+#: templates/print/order-sheets.php:74
+msgid "In this order"
+msgstr ""
+
+#: templates/product/options.php:55
+#: templates/product/options.php:92
+msgid "(required)"
+msgstr ""
+
+#: templates/product/options.php:64
+#: templates/product/options.php:111
+msgid "None"
+msgstr ""
+
+#: templates/product/options.php:111
+msgid "Choose an option"
+msgstr ""
+
+#. translators: 1: characters typed so far, 2: most characters allowed.
+#: templates/product/options.php:142
+#, php-format
+msgid "%1$s of %2$s characters"
+msgstr ""
+
+#: templates/product/options.php:158
+msgid "Price with options:"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+#, js-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Too soon"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Available"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Loading dates…"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "No date is available right now. Please try again later or contact us."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+#, js-format
+msgid "%1$s needs %2$s of notice. The earliest date is %3$s."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+#, js-format
+msgid "The earliest date is %s."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Previous month"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Next month"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Chosen"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Choose a date first, then a time."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+#, js-format
+msgid "We are holding this date for you for %s."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Your hold on this date has ended. Choose the date again to keep it."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Dates could not be loaded. Check your connection and try again."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "That did not work. Please try again."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Your cart changed and the date you chose no longer fits. Please choose a date again."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Pickup or delivery date"
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Lets customers choose the date their made-to-order products are due."
+msgstr ""
+
+#: assets/checkout/checkout-ERCPapx1.js:1
+msgid "Customers choose a pickup or delivery date here when their cart has a made-to-order product."
+msgstr ""

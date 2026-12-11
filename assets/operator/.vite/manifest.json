@@ -1,0 +1,43 @@
+{
+  "src/main.tsx": {
+    "file": "assets/main-DH-Yckwr.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/screens/Order.tsx",
+      "src/screens/Calendar.tsx",
+      "src/screens/More.tsx"
+    ],
+    "css": [
+      "assets/main-5ks0qeBx.css"
+    ]
+  },
+  "src/screens/Calendar.tsx": {
+    "file": "assets/Calendar-C13GwCFD.js",
+    "name": "Calendar",
+    "src": "src/screens/Calendar.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/screens/More.tsx": {
+    "file": "assets/More-RsKoI_R5.js",
+    "name": "More",
+    "src": "src/screens/More.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ]
+  },
+  "src/screens/Order.tsx": {
+    "file": "assets/Order-hnJzZfHW.js",
+    "name": "Order",
+    "src": "src/screens/Order.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ]
+  }
+}

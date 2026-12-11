@@ -1,0 +1,190 @@
+/*
+ * Admin screens layout. Colours, type and radii only from the generated tokens (apps/ui); no hex values here.
+ * Staff touch targets come from the shared components (`btn--staff` 56px where a screen needs it).
+ */
+.lwbakery-admin {
+  box-sizing: border-box;
+  max-width: 1400px;
+  margin-block-start: 16px;
+  color: var(--lwbakery-ink);
+}
+.lwbakery-admin *,
+.lwbakery-admin *::before,
+.lwbakery-admin *::after {
+  box-sizing: border-box;
+}
+.lwbakery-admin__screen,
+.lwbakery-admin__stack {
+  display: grid;
+  gap: 16px;
+}
+.lwbakery-admin__muted {
+  color: var(--lwbakery-ink-muted);
+  margin: 0;
+}
+.lwbakery-admin__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.lwbakery-admin__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.lwbakery-admin__toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.lwbakery-admin__panel {
+  display: grid;
+  gap: 12px;
+  max-width: 640px;
+  padding: 16px;
+  background: var(--lwbakery-surface-raised);
+  border: 1px solid var(--lwbakery-line-strong);
+  border-radius: var(--lwbakery-radius-lg, 12px);
+  box-shadow: var(--lwbakery-shadow-md);
+}
+.lwbakery-admin__panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.lwbakery-admin__h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+.lwbakery-admin__form {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+.lwbakery-admin__form--wide {
+  max-width: 720px;
+}
+.lwbakery-admin__fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.lwbakery-admin__check {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  min-height: 44px;
+}
+.lwbakery-admin__check > span {
+  display: grid;
+  gap: 2px;
+}
+.lwbakery-admin__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.lwbakery-admin__danger-zone {
+  padding-block-start: 12px;
+  border-block-start: 1px solid var(--lwbakery-line);
+}
+/*
+ * Segmented rows (the settings tabs, the slot-rule and area switches) wrap onto more lines when they are wider than
+ * the screen instead of widening the page. The row gap keeps each button's enlarged touch area (the shared
+ * component's ::after, `--lwbakery-touch` tall) clear of the line below.
+ */
+body.wp-admin .lwbakery-admin .lwbakery-segmented {
+  flex-wrap: wrap;
+  max-width: 100%;
+  row-gap: max(8px, calc(var(--lwbakery-touch) - 36px));
+  border-radius: var(--lwbakery-radius-lg);
+}
+body.wp-admin .lwbakery-admin .lwbakery-segmented__btn {
+  max-width: 100%;
+}
+.lwbakery-admin__table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--lwbakery-surface-raised);
+  border: 1px solid var(--lwbakery-line);
+  border-radius: var(--lwbakery-radius-lg, 12px);
+}
+.lwbakery-admin__table th,
+.lwbakery-admin__table td {
+  padding: 12px;
+  text-align: start;
+  vertical-align: top;
+  border-block-end: 1px solid var(--lwbakery-line);
+}
+.lwbakery-admin__table thead th {
+  font-size: 0.8125rem;
+  color: var(--lwbakery-ink-muted);
+}
+.lwbakery-admin__table tbody tr:last-child > * {
+  border-block-end: 0;
+}
+.lwbakery-admin__table tbody th {
+  font-weight: 600;
+}
+.lwbakery-admin__sub {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--lwbakery-ink-muted);
+}
+.lwbakery-admin__legend {
+  padding: 0;
+  margin-block-end: 4px;
+  font-weight: 600;
+}
+.lwbakery-admin__row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+.lwbakery-admin__options {
+  display: grid;
+  gap: 12px;
+}
+.lwbakery-admin__option {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) minmax(110px, 1fr);
+  gap: 8px 12px;
+  padding: 12px;
+  background: var(--lwbakery-surface);
+  border: 1px solid var(--lwbakery-line);
+  border-radius: var(--lwbakery-radius-ctl, 8px);
+}
+.lwbakery-admin__option > .lwbakery-admin__actions {
+  grid-column: 1 / -1;
+}
+.lwbakery-admin__days {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+@media (max-width: 782px) {
+  .lwbakery-admin__table thead {
+    display: none;
+  }
+  .lwbakery-admin__table tr {
+    display: grid;
+    padding-block: 8px;
+    border-block-end: 1px solid var(--lwbakery-line);
+  }
+  .lwbakery-admin__table th,
+  .lwbakery-admin__table td {
+    padding: 4px 12px;
+    border: 0;
+  }
+  .lwbakery-admin__option {
+    grid-template-columns: 1fr;
+  }
+}

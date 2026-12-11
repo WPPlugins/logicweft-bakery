@@ -1,0 +1,19 @@
+{
+    "name": "logicweft/logicweft-bakery",
+    "description": "Custom cake orders and bakery pre-orders on WooCommerce: notice periods, daily limits, cake options, a pickup or delivery date, and a bake list for the bakery.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "LogicWeft\\Bakery\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}
